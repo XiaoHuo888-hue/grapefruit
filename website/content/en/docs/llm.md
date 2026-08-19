@@ -18,6 +18,7 @@ The response streams back in real time, so you see the decompiled code as it gen
 - **OpenAI** — GPT models
 - **Google Gemini**
 - **OpenRouter** — access multiple models through a single API
+- **[OrcaRouter](https://www.orcarouter.ai)** — a gateway that routes to multiple models through a single OpenAI-compatible API. It also runs gateway-level, zero-trust security for AI agents on the same endpoint — screening every prompt/response and governing every tool call on a default-deny basis, with no application code changes.
 
 ## Setup
 
@@ -51,6 +52,11 @@ LLM_MODEL=gemini-2.5-flash
 LLM_PROVIDER=openrouter
 LLM_API_KEY=sk-or-...
 LLM_MODEL=anthropic/claude-sonnet-4-20250514
+
+# OrcaRouter (gateway)
+LLM_PROVIDER=orcarouter
+LLM_API_KEY=sk-orca-...
+LLM_MODEL=orcarouter/auto
 ```
 
 ## Output Languages

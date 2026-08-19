@@ -37,7 +37,7 @@ igf setup --global  # 安装到 ~/.claude/skills/（所有项目可用）
 - [文件浏览器与预览](/cn/docs/files) — 文件系统导航、十六进制查看、SQLite 编辑器、plist 查看器、图片/音频/字体预览
 - [数据审查](/cn/docs/data) — keychain/keystore、网络监控、加密拦截、隐私审计
 - [平台功能](/cn/docs/platforms) — iOS（entitlements、Info.plist、XPC、JSContext、WKWebView）和 Android（APK 浏览、内容提供器、JNI 追踪、资源、WebView）
-- [LLM 配置](/cn/docs/llm) — 配置 Anthropic、OpenAI、Gemini 或 OpenRouter 实现 AI 反编译
+- [LLM 配置](/cn/docs/llm) — 配置 Anthropic、OpenAI、Gemini、OpenRouter 或 OrcaRouter 实现 AI 反编译
 
 ## 架构
 

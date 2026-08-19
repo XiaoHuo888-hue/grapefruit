@@ -411,7 +411,7 @@ function AiDecompileView({
                 AI decompilation requires an LLM provider. Set these environment variables before starting the server:
               </p>
               <pre className="text-[11px] text-left bg-muted rounded-md px-3 py-2 w-full font-mono">
-                {`LLM_PROVIDER=anthropic   # or openai, gemini, openrouter\nLLM_API_KEY=sk-...\nLLM_MODEL=claude-sonnet-4-20250514`}
+                {`LLM_PROVIDER=anthropic   # or openai, gemini, openrouter, orcarouter\nLLM_API_KEY=sk-...\nLLM_MODEL=claude-sonnet-4-20250514`}
               </pre>
             </>
           ) : (

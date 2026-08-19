@@ -11,6 +11,9 @@ LLM_PROVIDER=anthropic LLM_API_KEY=sk-ant-... LLM_MODEL=claude-sonnet-4-20250514
 # OpenAI
 LLM_PROVIDER=openai LLM_API_KEY=sk-... LLM_MODEL=gpt-4o igf
 
+# OrcaRouter (gateway)
+LLM_PROVIDER=orcarouter LLM_API_KEY=sk-orca-... LLM_MODEL=orcarouter/auto igf
+
 # Local (Ollama)
 LLM_BASE_URL=http://localhost:11434/v1 LLM_MODEL=llama3 igf
 ```
@@ -34,8 +37,9 @@ LLM_BASE_URL=http://localhost:11434/v1 LLM_MODEL=llama3 igf
 | `openai` | `https://api.openai.com` | OpenAI Chat Completions |
 | `gemini` | `https://generativelanguage.googleapis.com` | Google Gemini |
 | `openrouter` | `https://openrouter.ai/api` | OpenAI-compatible |
+| `orcarouter` | `https://api.orcarouter.ai` | OpenAI-compatible |
 
-When using a built-in provider, `LLM_BASE_URL` is optional — the known endpoint is used automatically.
+When using a built-in provider, `LLM_BASE_URL` is optional — the known endpoint is used automatically. [OrcaRouter](https://www.orcarouter.ai) is a gateway that routes to multiple models through a single OpenAI-compatible API. It also runs gateway-level, zero-trust security for AI agents on the same endpoint — screening every prompt/response and governing every tool call on a default-deny basis, with no application code changes.
 
 ## Custom / OpenAI-Compatible Endpoints
 

@@ -3,6 +3,7 @@ const KNOWN_ENDPOINTS: Record<string, string> = {
   openai: "https://api.openai.com",
   gemini: "https://generativelanguage.googleapis.com",
   openrouter: "https://openrouter.ai/api",
+  orcarouter: "https://api.orcarouter.ai",
 };
 
 type Format = "anthropic" | "gemini" | "openai";
@@ -194,7 +195,7 @@ function extractDelta(format: Format, json: unknown): string {
     return "";
   }
 
-  // openai / openrouter
+  // openai / openrouter / orcarouter
   const choices = data.choices as Array<{ delta: { content?: string } }>;
   return choices?.[0]?.delta?.content ?? "";
 }

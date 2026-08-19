@@ -37,7 +37,7 @@ After installation, use `/igf` in Claude Code to interact with the IGF server, o
 - [File Browser & Previews](/docs/files) — filesystem navigation, hex view, SQLite editor, plist viewer, image/audio/font preview
 - [Data Inspection](/docs/data) — keychain/keystore, network monitoring, crypto interception, privacy auditing
 - [Platform Features](/docs/platforms) — iOS (entitlements, Info.plist, XPC, JSContext, WKWebView) and Android (APK browser, content providers, JNI trace, resources, WebView)
-- [LLM Configuration](/docs/llm) — set up AI decompilation with Anthropic, OpenAI, Gemini, or OpenRouter
+- [LLM Configuration](/docs/llm) — set up AI decompilation with Anthropic, OpenAI, Gemini, OpenRouter, or OrcaRouter
 
 ## Architecture
 

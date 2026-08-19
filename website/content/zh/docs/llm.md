@@ -18,6 +18,7 @@ Grapefruit 可以使用大语言模型将反汇编代码反编译为可读源代
 - **OpenAI** — GPT 模型
 - **Google Gemini**
 - **OpenRouter** — 一个 API 接入多种模型
+- **[OrcaRouter](https://www.orcarouter.ai)** — 网关，通过单个 OpenAI 兼容 API 路由到多种模型。它还在同一端点运行网关级零信任 AI 代理安全防护——默认拒绝地审查每个 prompt/response 并管控每个工具调用，无需改动应用代码。
 
 ## 配置
 
@@ -51,6 +52,11 @@ LLM_MODEL=gemini-2.5-flash
 LLM_PROVIDER=openrouter
 LLM_API_KEY=sk-or-...
 LLM_MODEL=anthropic/claude-sonnet-4-20250514
+
+# OrcaRouter（网关）
+LLM_PROVIDER=orcarouter
+LLM_API_KEY=sk-orca-...
+LLM_MODEL=orcarouter/auto
 ```
 
 ## 输出语言
