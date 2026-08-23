@@ -46,7 +46,7 @@ Grapefruit 内置完全基于浏览器的反编译器，由编译为 WebAssembly
 以上所有分析模式均支持 AI 反编译。用环境变量配置 LLM 服务商：
 
 ```
-LLM_PROVIDER=anthropic   # 或 openai, gemini, openrouter
+LLM_PROVIDER=anthropic   # 或 openai, gemini, openrouter, orcarouter
 LLM_API_KEY=sk-...
 LLM_MODEL=claude-sonnet-4-20250514
 ```

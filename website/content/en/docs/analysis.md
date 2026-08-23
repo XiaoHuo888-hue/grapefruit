@@ -48,7 +48,7 @@ React Native apps using the Hermes engine compile JavaScript to proprietary byte
 All three analysis modes (native, DEX, Hermes) support AI-powered decompilation. Configure the LLM provider with environment variables:
 
 ```
-LLM_PROVIDER=anthropic   # or openai, gemini, openrouter
+LLM_PROVIDER=anthropic   # or openai, gemini, openrouter, orcarouter
 LLM_API_KEY=sk-...
 LLM_MODEL=claude-sonnet-4-20250514
 ```
